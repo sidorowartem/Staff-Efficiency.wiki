@@ -1,0 +1,15 @@
+It is supposed that database is already installed and running as windows service, or linux daemon.
+
+Steps to build and run project
+
+1. Open command line and go to the project directory(e.g. cd C:\\workspace\\Staff-Efficiency) this directory will be called root folder
+2. From root folder go to database folder (e.g. cd database)
+3. Build folder and use database migration scripts to create tables and fill them with test data.
+3.1. We are going to use flyway plugin for gradle in this project, so to use migration scripts just run "gradle flywayMigrate"
+4. Go back to root folder and proceed to the client app folder(e.g. cd client)
+5. Build the war file with gradle(e.g. gradle clean war)
+5.1. War file will be located in client\\build\\libs folder
+6. Copy StaffEfficiency.war file to tomcat80\\webapps folder. 
+6.1. If this file is already there, it is recomented to delete both war file and StaffEfficiency folder
+7. Go to tomcat80\\bin folder and start the tomcat executing startup.bat or startup.sh file.
+8. Open browser and go to "http://localhost:8080/StaffEficiency/":http://localhost:8080/StaffEficiency/ url
