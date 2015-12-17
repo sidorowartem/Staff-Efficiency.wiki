@@ -12,4 +12,4 @@ Steps to build and run project
 6. Copy StaffEfficiency.war file to tomcat80\\webapps folder. 
 6.1. If this file is already there, it is recomented to delete both war file and StaffEfficiency folder
 7. Go to tomcat80\\bin folder and start the tomcat executing startup.bat or startup.sh file.
-8. Open browser and go to "http://localhost:8080/StaffEficiency/":http://localhost:8080/StaffEficiency/ url
+8. Open browser and go to "http://localhost:8080/StaffEfficiency/":http://localhost:8080/StaffEfficiency/ url
