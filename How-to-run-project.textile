@@ -2,6 +2,11 @@ It is supposed that database is already installed and running as windows service
 
 Steps to build and run project
 
+*!!!!IMPORTANT NOTE!!!!*
+*If you are using tomcat v 8.0.30 - add flag to the configuration*
+"https://bz.apache.org/bugzilla/show_bug.cgi?id=58660#c4":https://bz.apache.org/bugzilla/show_bug.cgi?id=58660#c4
+
+
 1. Open command line and go to the project directory(e.g. cd C:\\workspace\\Staff-Efficiency) this directory will be called root folder
 2. From root folder go to database folder (e.g. cd database)
 3. Execute gradle comand in folder to use database migration scripts for creating tables and filling them with test data.
