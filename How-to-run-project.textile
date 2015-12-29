@@ -3,7 +3,7 @@ It is supposed that database is already installed and running as windows service
 Steps to build and run project
 
 *!!!!IMPORTANT NOTE!!!!*
-*If you are using tomcat v 8.0.30 - add flag to the configuration*
+*If you are using tomcat v8.0.29 or v8.0.30 - add flag to the configuration*
 "https://bz.apache.org/bugzilla/show_bug.cgi?id=58660#c4":https://bz.apache.org/bugzilla/show_bug.cgi?id=58660#c4
 
 
